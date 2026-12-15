@@ -1,0 +1,24 @@
+# Engine caches and generated script IDs (resources use res:// paths)
+.godot/
+.redot/
+*.gd.uid
+*.import
+export_credentials.cfg
+export_presets.cfg
+override.cfg
+
+# Local tools, logs and exports
+.vscode/
+.idea/
+.env
+.env.*
+*.log
+*.tmp
+build/
+dist/
+exports/
+*.pck
+*.exe
+*.zip
+.DS_Store
+Thumbs.db
